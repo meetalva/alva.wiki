@@ -4,7 +4,7 @@ Various user insights have been generated with user interviews, research and use
 `20.11.17`
 | Detailed Product Designer  | Holistic Ecosystem Designer  | Frontend Engineer  | Product Manager / Owner  |
 |---|---|---|---|
-|   |   |   |   |
+| a  | b  | c  | d  |
 
 
 ## Story Mapping (MVP) 
