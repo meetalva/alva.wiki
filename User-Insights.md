@@ -27,12 +27,3 @@ Various user insights have been generated with user interviews, research and use
 |   | add tags & metadata  |   |   |   | switch component state  |   |   |   |   |   |   |
 |   | search  |   |   |   | import da.. behaviour  |   |   |   |   |   |   |
 |   | setup database for project  |   |   |   |   |   |   |   |   |   |   |
-|   |   |   |   |   |   |   |   |   |   |   |   |
-|   |   |   |   |   |   |   |   |   |   |   |   |
-|   |   |   |   |   |   |   |   |   |   |   |   |
-|   |   |   |   |   |   |   |   |   |   |   |   |
-|   |   |   |   |   |   |   |   |   |   |   |   |
-|   |   |   |   |   |   |   |   |   |   |   |   |
-|   |   |   |   |   |   |   |   |   |   |   |   |
-|   |   |   |   |   |   |   |   |   |   |   |   |
-|   |   |   |   |   |   |   |   |   |   |   |   |
