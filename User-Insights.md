@@ -1,12 +1,14 @@
 Various user insights have been generated with user interviews, research and user requirements. To kick off the project this insights are shared on this page.
 
-## User Groups `20.11.17`
+## Users & Goals
+`20.11.17`
 | Detailed Product Designer  | Holistic Ecosystem Designer  | Frontend Engineer  | Product Manager / Owner  |
 |---|---|---|---|
 |   |   |   |   |
 
 
-## Story Mapping (MVP) `20.11.17`
+## Story Mapping (MVP) 
+`20.11.17`
 From the insights gained from the user group requirements a story map has been created that defines several touchpoints when interacting with the application. To have a realistic goal for a first release, the story map has been sliced in MVP and Post-MVP relevant stories.
 
 | Manage App  | Manage Project  | Manage Pages  | Add / Arrange Component  | Change Properties  | Add Interaction | (Pre-)view Component | Comment Project | Export Project | Save Project | Add Plugins
@@ -19,7 +21,8 @@ From the insights gained from the user group requirements a story map has been c
 |   | Change pattern library for project  | update component version  |   |   |   |   |   |   |   |   |
 
 
-## Story Mapping (Post MVP) `20.11.17`
+## Story Mapping (Post MVP) 
+`20.11.17`
 | Manage App  | Manage Project  | Manage Pages  | Add / Arrange Component  | Change Properties  | Add Interaction | Extend Component | (Pre-)view Component | Comment Project | Export Project | Save Project | Add Plugins
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | Install native OSX App  | Invite Collaborators  | Rearrange views  | Replace Component  | Use variables in properties  | use estabslished trigger (click, swipe, pinch, ...)  | shadow copy of component  | review with external URL  | Create comment for page  | download as Sketch  | Add summary and message to commit  | use Google Spreadsheet as variable  |
