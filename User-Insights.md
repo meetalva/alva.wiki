@@ -19,7 +19,7 @@ From the insights gained from the user group requirements a story map has been c
 | Install via Terminal  | Open existing project  | Open existing views  | add component to view  | change all public properties  |   | interact with prototype  |   |   |   |   |
 | Run on local machine  | Create Project  | create view  | change order  | see live preview  |   |   |   |   |   |   |
 | Update App  | Rename project  | rename view  | add component child  | import png  |   |   |   |   |   |   |
-|   | Delete Project  | delete view  | delete component  | reuse png  |   |   |   |   |   |   |
+| Install native OSX App  | Delete Project  | delete view  | delete component  | reuse png  |   |   |   |   |   |   |
 |   | Change pattern library for project  | update component version  |   |   |   |   |   |   |   |   |
 
 
@@ -28,7 +28,7 @@ From the insights gained from the user group requirements a story map has been c
 
 | Manage App  | Manage Project  | Manage Pages  | Add / Arrange Component  | Change Properties  | Add Interaction | Extend Component | (Pre-)view Component | Comment Project | Export Project | Save Project | Add Plugins
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Install native OSX App  | Invite Collaborators  | Rearrange views  | Replace Component  | Use variables in properties  | use estabslished trigger (click, swipe, pinch, ...)  | shadow copy of component  | review with external URL  | Create comment for page  | download as Sketch  | Add summary and message to commit  | use Google Spreadsheet as variable  |
+|   | Invite Collaborators  | Rearrange views  | Replace Component  | Use variables in properties  | use estabslished trigger (click, swipe, pinch, ...)  | shadow copy of component  | review with external URL  | Create comment for page  | download as Sketch  | Add summary and message to commit  | use Google Spreadsheet as variable  |
 | Authentication  | Manage Permissions  | Duplicate views  | set status (WIP, open, ...)  | fixed position?  | create custom trigger  |   | set + update password  | sync comments with issues  | download as PDF  | sync with git  | Google Translate  |
 |   | Set favorites  | Multiselect Views (delete, ...)  |   | Change basic properties (hide, opacity, ...) | Add trigger to view  |   | Invite / Share link  | Respond to comment  | download as HTML  |   |   |
 |   | Duplicate project  | Search  |   |   | Add custom action  |   | Compare Versions  | Assign comment  | Download site map  |   |   |
