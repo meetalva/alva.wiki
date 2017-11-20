@@ -16,11 +16,23 @@ Various user insights have been generated with user interviews, research and use
 |   | Change pattern library for project  | update component version  |   |   |   |   |   |   |   |   |
 
 ## Story Mapping (Post MVP)
-| Manage App  | Manage Project  | Manage Pages  | Add / Arrange Component  | Change Properties  | Add Interaction | (Pre-)view Component | Comment Project | Export Project | Save Project | Add Plugins
-|---|---|---|---|---|---|---|---|---|---|---|
-|   |   |   |   |   |   |   |   |   |   |   |
-|   |   |   |   |   |   |   |   |   |   |   |
-|   |   |   |   |   |   |   |   |   |   |   |
-|   |   |   |   |   |   |   |   |   |   |   |
-|   |   |   |   |   |   |   |   |   |   |   |
-|   |   |   |   |   |   |   |   |   |   |   |
+| Manage App  | Manage Project  | Manage Pages  | Add / Arrange Component  | Change Properties  | Add Interaction | Extend Component | (Pre-)view Component | Comment Project | Export Project | Save Project | Add Plugins
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Install native OSX App  | Invite Collaborators  | Rearrange views  | Replace Component  | Use variables in properties  | use estabslished trigger (click, swipe, pinch, ...)  | shadow copy of component  | review with external URL  | Create comment for page  | download as Sketch  | Add summary and message to commit  | use Google Spreadsheet as variable  |
+| Authentication  | Manage Permissions  | Duplicate views  | set status (WIP, open, ...)  | fixed position?  | create custom trigger  |   | set + update password  | sync comments with issues  | download as PDF  | sync with git  | Google Translate  |
+|   | Set favorites  | Multiselect Views (delete, ...)  |   | Change basic properties (hide, opacity, ...) | Add trigger to view  |   | Invite / Share link  | Respond to comment  | download as HTML  |   |   |
+|   | Duplicate project  | Search  |   |   | Add custom action  |   | Compare Versions  | Assign comment  | Download site map  |   |   |
+|   | filter projects  | add tags & metadata  |   |   | set custom transition  |   |   | create comment on component  | download user flow map  |   |   |
+|   |   |   |   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |   |   |   |
