@@ -5,7 +5,10 @@ Various user insights have been generated with user interviews, research and use
 |---|---|---|---|
 |   |   |   |   |
 
+
 ## Story Mapping (MVP)
+From the insights gained from the user group requirements a story map has been created that defines several touchpoints when interacting with the application. To have a realistic goal for a first release, the story map has been sliced in MVP and Post-MVP relevant stories.
+
 | Manage App  | Manage Project  | Manage Pages  | Add / Arrange Component  | Change Properties  | Add Interaction | (Pre-)view Component | Comment Project | Export Project | Save Project | Add Plugins
 |---|---|---|---|---|---|---|---|---|---|---|
 | Download App  | View existing project  | View existing views  | view all library components  | change name  |   | Switch to view  |   | Preview on different devices  |   | Autosave to filesystem  |
@@ -14,6 +17,7 @@ Various user insights have been generated with user interviews, research and use
 | Update App  | Rename project  | rename view  | add component child  | import png  |   |   |   |   |   |   |
 |   | Delete Project  | delete view  | delete component  | reuse png  |   |   |   |   |   |   |
 |   | Change pattern library for project  | update component version  |   |   |   |   |   |   |   |   |
+
 
 ## Story Mapping (Post MVP)
 | Manage App  | Manage Project  | Manage Pages  | Add / Arrange Component  | Change Properties  | Add Interaction | Extend Component | (Pre-)view Component | Comment Project | Export Project | Save Project | Add Plugins
