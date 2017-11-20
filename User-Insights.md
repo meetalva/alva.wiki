@@ -1,3 +1,5 @@
+Various user insights have been generated with user interviews, research and user requirements. To kick off the project this insights are shared on this page.
+
 ## User Groups
 | Detailed Product Designer  | Holistic Ecosystem Designer  | Frontend Engineer  | Product Manager / Owner  |
 |---|---|---|---|
@@ -16,4 +18,9 @@
 ## Story Mapping (Post MVP)
 | Manage App  | Manage Project  | Manage Pages  | Add / Arrange Component  | Change Properties  | Add Interaction | (Pre-)view Component | Comment Project | Export Project | Save Project | Add Plugins
 |---|---|---|---|---|---|---|---|---|---|---|
+|   |   |   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |   |   |
+|   |   |   |   |   |   |   |   |   |   |   |
 |   |   |   |   |   |   |   |   |   |   |   |
