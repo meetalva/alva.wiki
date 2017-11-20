@@ -23,10 +23,10 @@ Various user insights have been generated with user interviews, research and use
 |   | Set favorites  | Multiselect Views (delete, ...)  |   | Change basic properties (hide, opacity, ...) | Add trigger to view  |   | Invite / Share link  | Respond to comment  | download as HTML  |   |   |
 |   | Duplicate project  | Search  |   |   | Add custom action  |   | Compare Versions  | Assign comment  | Download site map  |   |   |
 |   | filter projects  | add tags & metadata  |   |   | set custom transition  |   |   | create comment on component  | download user flow map  |   |   |
-|   |   |   |   |   |   |   |   |   |   |   |   |
-|   |   |   |   |   |   |   |   |   |   |   |   |
-|   |   |   |   |   |   |   |   |   |   |   |   |
-|   |   |   |   |   |   |   |   |   |   |   |   |
+|   | import additional library  |   |   |   | view transition  |   |   | mention members in comments  | view component list  |   |   |
+|   | add tags & metadata  |   |   |   | switch component state  |   |   |   |   |   |   |
+|   | search  |   |   |   | import da.. behaviour  |   |   |   |   |   |   |
+|   | setup database for project  |   |   |   |   |   |   |   |   |   |   |
 |   |   |   |   |   |   |   |   |   |   |   |   |
 |   |   |   |   |   |   |   |   |   |   |   |   |
 |   |   |   |   |   |   |   |   |   |   |   |   |
