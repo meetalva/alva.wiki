@@ -1,4 +1,4 @@
-# Welcome to the stackedapp wiki!
+# Welcome to the Alva wiki!
 
 Here you will find all necessary information about the tool. 
 
